@@ -1,7 +1,7 @@
 Here is the demonstration of the tool I have used for performing an HTB Lab (Retired Machine with Writeup) with ESC1 vulnerability
 
 1. Request and Export certificates via DCOM/SMB with current login user context
-<img width="1679" height="694" alt="2025-11-02_21-20" src="https://github.com/user-attachments/assets/be7f0c93-d9c8-45ae-8760-98f048d4756c" />
+<img width="1411" height="504" alt="image" src="https://github.com/user-attachments/assets/a0b18bca-3b7a-4073-86e3-dd62df38a2c4" />
  
 2. Certificate stored successfully
 <img width="1123" height="363" alt="2025-11-02_21-20_1" src="https://github.com/user-attachments/assets/2e5c3f4b-84fa-45fe-a445-ce818ee3fdb0" />
